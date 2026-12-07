@@ -2,6 +2,12 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y versionado [SemVer](https://semver.org/lang/es/).
 
+## [1.2.3] - 2026-12-07
+
+### Corregido
+
+- La imagen al compartir el link cambia de nombre para que LinkedIn deje de mostrar la versión guardada en caché.
+
 ## [1.2.2] - 2026-12-07
 
 ### Cambiado
