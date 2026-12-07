@@ -2,6 +2,13 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y versionado [SemVer](https://semver.org/lang/es/).
 
+## [1.2.2] - 2026-12-07
+
+### Cambiado
+
+- La imagen que aparece al compartir el link ahora tiene el estilo collage del sitio.
+- Los enlaces a LinkedIn usan la nueva URL del perfil.
+
 ## [1.2.1] - 2026-12-07
 
 ### Cambiado

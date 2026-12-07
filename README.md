@@ -94,4 +94,4 @@ python3 -m http.server 8000
 
 - Email: [achintimorales@gmail.com](mailto:achintimorales@gmail.com)
 - GitHub: [@achinti24](https://github.com/achinti24)
-- LinkedIn: [Achinti Morales Hernández](https://www.linkedin.com/in/achinti-morales-hern%C3%A1ndez-879172338/)
+- LinkedIn: [Achinti Morales Hernández](https://www.linkedin.com/in/achinti-morales/)
